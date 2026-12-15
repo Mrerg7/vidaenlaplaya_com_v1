@@ -1,61 +1,45 @@
 ---
 layout: ../../layouts/InsightLayout.astro
-title: How to Buy a Domain Name Securely with Escrow
-description: A step-by-step walkthrough of a safe domain purchase — offer, written agreement, escrow funding, auth-code transfer, and confirmed handover.
+title: How a Domain-Only Escrow Transfer Works
+description: A practical walkthrough of closing a domain-only transfer — direct inquiry, written terms, mutual escrow selection, authorization code, and DNS handover.
 pubDate: 2026-10-06
-category: Buyer Guide
+category: Transfer Guide
 ---
 
-Buying a five-figure domain does not require a lawyer on retainer, but it does require a process. Escrow exists precisely
-so that neither side has to trust the other — the money and the domain move only when both conditions are met.
+Acquiring a domain name privately is straightforward when both sides follow a clear sequence. Using an independent escrow service ensures that funds and domain control move only when agreed conditions are met.
 
-## Step 1 — Make contact and agree on price
+## Step 1 — Direct email inquiry
 
-Start with a clear message: who you are, what the domain is for, and what you are willing to pay. Serious inquiries get
-answers fast — for [VidaEnLaPlaya.com](/), every serious offer receives a personal response within 24 hours. Use the
-[offer form](/#offer) or email `sales@desertrich.com` directly.
+Start with a concise email introducing yourself or your organization, your proposed offer, and any preferred closing window. For [vidaenlaplaya.com](/), all inquiries go directly by email to `sales@desertrich.com` — there are no web forms on the site.
 
-## Step 2 — Confirm the terms in writing
+## Step 2 — Written confirmation of terms
 
-Before money moves, put four things in writing: the agreed price, the escrow provider, the transfer method, and the
-timeline. A short confirmation email from both parties is usually enough for a standard transaction.
+Before anything is funded, buyer and seller confirm key details in writing: the agreed terms, the chosen escrow provider, the transfer method (registrar push or EPP authorization code), and the expected handover steps.
 
-## Step 3 — Open an escrow transaction
+## Step 3 — Closing through a mutually chosen escrow provider
 
-A reputable third party — **Escrow.com**, an attorney escrow service, or your own counsel — holds the funds. The buyer
-pays into escrow; the seller sees the funds are secured but cannot withdraw them until the transfer completes. Typical
-fees are a small percentage of the price, usually capped.
+The transaction closes through an escrow provider chosen by buyer and seller. The buyer funds escrow according to the provider's instructions; the seller does not receive payment until the domain transfer is verified.
 
-Never wire money directly to a seller you have not verified, and never pay by gift card, crypto to an unknown wallet, or
-any method that cannot be reversed.
+Never wire funds directly to an unverified party or use an irreversible payment channel outside an agreed escrow arrangement.
 
-## Step 4 — Transfer the domain
+## Step 4 — Registrar transfer or account push
 
-Once escrow confirms the funds, the seller provides the **auth code** (an EPP transfer code) or pushes the name to a
-registrar account you specify. The domain moves to your account while remaining locked against sale to anyone else.
+Once escrow confirms cleared funds, the seller unlocks the domain and delivers either an EPP authorization code for registrar-to-registrar transfer or initiates an internal push to the buyer's account at the same registrar.
 
-For most standard transfers this completes within **1–3 business days** after funds clear.
+## Step 5 — Verification and release
 
-## Step 5 — Confirm and release
+Before confirming receipt to the escrow provider, the buyer verifies that:
 
-Verify three things before releasing escrow:
+1. The domain appears inside the buyer's own registrar account.
+2. Registrar lock and account security controls are enabled by the buyer.
+3. Nameservers and DNS records are under the buyer's sole control.
 
-1. The domain appears in *your* registrar account.
-2. The lock is removed and the name is under your control.
-3. Administrative contact details point to your email.
+Once confirmed, the escrow provider releases funds and the domain-only sale is complete.
 
-Escrow then releases payment to the seller, and the transaction is closed.
+## Preparation checklist
 
-## Extra safeguards worth taking
+- Complete an independent trademark review for your planned use before funding escrow.
+- Confirm you are corresponding with the email address published on the domain's site.
+- Verify that the transfer scope is clearly understood as a domain-only sale covering registration and DNS control.
 
-- Check the domain's history: registrar age, prior use, and any trademark conflicts.
-- Use an HTTPS site and confirm you are corresponding with the address published by the seller.
-- Ask for a simple purchase agreement if the price is significant.
-
-## The short version
-
-Offer → agree in writing → fund escrow → transfer by auth code → verify → release. Four days, no exposure, no trust
-required.
-
-If you are ready to run that process on [VidaEnLaPlaya.com](/), start with [how premium domain names are
-valued](/insights/how-premium-domains-are-valued/) for pricing context, then [make your offer](/#offer).
+Review the [acquisition overview](/acquire/) or [legal notice](/legal/) for [vidaenlaplaya.com](/), or read [what makes a coastal .com domain memorable](/insights/how-premium-domains-are-valued/).

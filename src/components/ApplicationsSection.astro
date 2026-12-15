@@ -1,64 +1,63 @@
 ---
 const filters = [
   { label: 'All', value: 'all' },
-  { label: 'Real Estate', value: 'realestate' },
+  { label: 'Coastal Living', value: 'living' },
   { label: 'Hospitality', value: 'hospitality' },
-  { label: 'Travel', value: 'travel' },
+  { label: 'Travel & Media', value: 'travel' },
   { label: 'Lifestyle', value: 'lifestyle' },
   { label: 'Wellness', value: 'wellness' },
-  { label: 'Investment', value: 'investment' },
+  { label: 'Editorial', value: 'editorial' },
 ];
 
 const useCases = [
   {
     emoji: '🏖️',
-    title: 'Luxury Real Estate &amp; Coastal Developments',
-    body: 'Beachfront properties, villa rentals, or a premier portal for oceanfront living.',
-    tags: 'realestate investment',
+    title: 'Coastal Living & Architecture',
+    body: 'An editorial directory, architectural showcase, or oceanfront living publication exploring coastal design and communities.',
+    tags: 'living editorial',
   },
   {
     emoji: '🏨',
-    title: 'Hospitality &amp; Resorts',
-    body: 'A flagship name for a boutique hotel group, wellness retreat, or private villa collection.',
-    tags: 'hospitality investment',
+    title: 'Boutique Hospitality & Stays',
+    body: 'A memorable umbrella name for coastal villas, boutique lodgings, or regional beach hospitality collections.',
+    tags: 'hospitality travel',
   },
   {
     emoji: '👗',
-    title: 'Lifestyle &amp; Fashion',
-    body: 'Premium beachwear, resort collections, home &amp; lifestyle products, or a full lifestyle brand.',
+    title: 'Resortwear & Home Goods',
+    body: 'A tactile consumer label for linen apparel, beach accessories, sun care, ceramics, and coastal interiors.',
     tags: 'lifestyle',
   },
   {
     emoji: '✈️',
-    title: 'Travel, Media &amp; Content',
-    body: 'A leading platform for beach destinations, digital nomad coastal living, or high-end travel media.',
-    tags: 'travel lifestyle',
+    title: 'Travel Guides & Coastal Media',
+    body: 'A bilingual destination guide covering shoreline towns, culinary spots, ferry routes, and slow coastal travel.',
+    tags: 'travel editorial',
   },
   {
     emoji: '🧘',
-    title: 'Wellness &amp; Experiential',
-    body: 'Yoga retreats, surf &amp; wellness programs, or luxury experiential travel.',
-    tags: 'wellness travel hospitality',
+    title: 'Surf, Movement & Retreats',
+    body: 'A calm brand identity for surf camps, shoreline yoga programs, breathwork workshops, and seasonal retreats.',
+    tags: 'wellness hospitality',
   },
   {
-    emoji: '💎',
-    title: 'Investment / Holding Play',
-    body: 'A scarce digital asset with strong brand equity and resale potential.',
-    tags: 'investment',
+    emoji: '🧭',
+    title: 'Bilingual Coastal Culture',
+    body: 'A digital magazine, podcast network, or newsletter celebrating ocean conservation, coastal cuisine, and art.',
+    tags: 'editorial lifestyle',
   },
 ];
 ---
 
-<section id="opportunity" class="py-20 sm:py-24 px-4 sm:px-6 scroll-mt-24">
+<section id="opportunity" class="py-16 sm:py-22 px-4 sm:px-6 scroll-mt-24">
   <div class="max-w-5xl mx-auto">
-    <div class="accent-line mb-8 reveal"></div>
-    <h2 class="section-title text-center mb-6 reveal">Endless High-Value Applications</h2>
+    <div class="accent-line mb-7 reveal"></div>
+    <h2 class="section-title text-center mb-5 reveal">Illustrative Brand Directions</h2>
     <p class="text-lg text-ocean-600 dark:text-ocean-300 text-center max-w-2xl mx-auto mb-10 reveal">
-      This domain is a blank canvas for visionary brands and projects. Filter by the path that fits you.
+      Concept previews showing how a buyer could shape vidaenlaplaya.com across coastal categories. Filter by theme below.
     </p>
 
-    <!-- Portfolio-style filter (instant, no backend) -->
-    <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12 reveal" role="group" aria-label="Filter opportunities by category">
+    <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10 reveal" role="group" aria-label="Filter concept directions by category">
       {filters.map((f, i) => (
         <button
           type="button"
@@ -74,9 +73,9 @@ const useCases = [
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
       {useCases.map((u) => (
         <div class="glass rounded-2xl p-7 text-center usecase-card reveal" data-tags={u.tags}>
-          <div class="text-3xl mb-4">{u.emoji}</div>
-          <h3 class="font-serif text-lg font-semibold text-ocean-900 dark:text-white mb-3" set:html={u.title} />
-          <p class="text-ocean-700 dark:text-ocean-300 text-sm leading-relaxed" set:html={u.body} />
+          <div class="text-3xl mb-4" aria-hidden="true">{u.emoji}</div>
+          <h3 class="font-serif text-lg font-semibold text-ocean-900 dark:text-white mb-3">{u.title}</h3>
+          <p class="text-ocean-700 dark:text-ocean-300 text-sm leading-relaxed">{u.body}</p>
         </div>
       ))}
     </div>

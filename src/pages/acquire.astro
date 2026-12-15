@@ -1,0 +1,135 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../consts';
+import {
+  breadcrumbNode,
+  graph,
+  productNode,
+  webPageNode,
+  websiteNode,
+} from '../lib/schema';
+
+const title = `Acquire ${SITE.domain} — ${SITE.askingLine}`;
+const description = `Direct domain-only acquisition overview for ${SITE.domain}. ${SITE.askingLine}. Inquiries via ${SITE.email}; closes through an escrow provider chosen by buyer and seller.`;
+
+const jsonLd = graph([
+  websiteNode(),
+  productNode(),
+  webPageNode({ path: '/acquire/', title, description }),
+  breadcrumbNode([
+    { name: 'Home', path: '/' },
+    { name: 'Acquire', path: '/acquire/' },
+  ]),
+]);
+---
+
+<BaseLayout title={title} description={description} canonicalPath="/acquire/" jsonLd={jsonLd}>
+  <section class="py-14 sm:py-20 px-4 sm:px-6 ocean-gradient">
+    <div class="max-w-5xl mx-auto">
+      <nav aria-label="Breadcrumb" class="text-sm text-ocean-600 dark:text-ocean-300 mb-8">
+        <ol class="flex flex-wrap items-center gap-2">
+          <li><a href="/" class="hover:text-ocean-900 dark:hover:text-white py-2 inline-block">{SITE.domain}</a></li>
+          <li aria-hidden="true">/</li>
+          <li class="text-ocean-900 dark:text-white">Acquire</li>
+        </ol>
+      </nav>
+
+      <div class="grid gap-8 lg:grid-cols-[1.08fr_0.92fr] items-start">
+        <div class="min-w-0">
+          <span class="pill">DOMAIN FOR SALE</span>
+          <h1 class="section-title mt-4 mb-4 break-words">
+            Acquire {SITE.domain}
+          </h1>
+          <p class="text-lg text-ocean-700 dark:text-ocean-200 leading-relaxed max-w-2xl">
+            Domain-only sale covering the domain name registration and DNS control for {SITE.domain} once escrow clears.
+            This site is an illustrative concept preview, not an operating business, and offers no services.
+          </p>
+
+          <article class="glass rounded-3xl p-6 sm:p-7 mt-7">
+            <div class="flex items-center justify-between gap-4 mb-4">
+              <span class="text-xs font-bold uppercase tracking-[1.8px] text-ocean-600 dark:text-ocean-300">Availability</span>
+              <span class="rounded-full bg-ocean-100 dark:bg-ocean-900 px-3 py-1 text-xs font-semibold text-ocean-800 dark:text-ocean-200">
+                Available
+              </span>
+            </div>
+
+            <div class="rounded-2xl overflow-hidden border border-ocean-200/80 dark:border-ocean-800">
+              <img
+                src="/media/hero-768.webp"
+                srcset="/media/hero-480.webp 480w, /media/hero-640.webp 640w, /media/hero-768.webp 768w, /media/hero-1200.webp 1200w"
+                sizes="(max-width: 1024px) calc(100vw - 64px), 520px"
+                alt="VidaEnLaPlaya.com bronze and turquoise medallion emblem on beach sand"
+                width="1200"
+                height="655"
+                class="w-full h-auto block"
+                loading="eager"
+              />
+            </div>
+
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ocean-900 dark:text-white mt-6">
+              {SITE.askingLine}
+            </h2>
+
+            <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5 text-sm">
+              <div>
+                <dt class="text-ocean-600 dark:text-ocean-300">Domain</dt>
+                <dd class="font-semibold text-ocean-900 dark:text-white mt-0.5">{SITE.domain}</dd>
+              </div>
+              <div>
+                <dt class="text-ocean-600 dark:text-ocean-300">Scope</dt>
+                <dd class="font-semibold text-ocean-900 dark:text-white mt-0.5">Domain-only sale</dd>
+              </div>
+              <div>
+                <dt class="text-ocean-600 dark:text-ocean-300">Closing</dt>
+                <dd class="font-semibold text-ocean-900 dark:text-white mt-0.5">An escrow provider chosen by buyer and seller</dd>
+              </div>
+              <div>
+                <dt class="text-ocean-600 dark:text-ocean-300">Contact</dt>
+                <dd class="font-semibold text-ocean-900 dark:text-white mt-0.5">{SITE.email}</dd>
+              </div>
+            </dl>
+          </article>
+
+          <p class="text-sm text-ocean-600 dark:text-ocean-300 mt-6 leading-relaxed">
+            Prospective buyers are responsible for completing an independent trademark review prior to funding escrow. See the
+            <a href="/#faq" class="underline underline-offset-4 hover:text-ocean-900 dark:hover:text-white">FAQ</a> and
+            <a href="/legal/" class="underline underline-offset-4 hover:text-ocean-900 dark:hover:text-white">legal notice</a>.
+          </p>
+        </div>
+
+        <aside class="min-w-0 glass rounded-3xl p-6 sm:p-8">
+          <span class="pill">DIRECT EMAIL ONLY</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ocean-900 dark:text-white mt-4 mb-3">
+            Send an acquisition inquiry
+          </h2>
+          <p class="text-ocean-700 dark:text-ocean-300 leading-relaxed mb-6">
+            There is no web form on this site. All inquiries are handled directly by email at
+            <a href={SITE.mailto} class="font-semibold text-ocean-800 dark:text-ocean-200 underline underline-offset-4">
+              {SITE.email}
+            </a>.
+          </p>
+
+          <ul class="space-y-3 text-sm text-ocean-700 dark:text-ocean-300 list-disc pl-5 mb-7">
+            <li>Your name and organization (if applicable)</li>
+            <li>Your proposed offer and preferred closing window</li>
+            <li>Preferred escrow provider and registrar transfer method</li>
+            <li>Optional note on planned brand direction</li>
+          </ul>
+
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a href={SITE.mailto} class="cta-accent flex-1 px-6 py-3.5 text-base">
+              Email {SITE.email}
+            </a>
+            <a href="/" class="cta-secondary px-6 py-3.5 text-base">
+              Back to preview
+            </a>
+          </div>
+
+          <p class="mt-5 font-mono text-xs text-ocean-600 dark:text-ocean-300">
+            Subject: Offer: {SITE.domain}
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

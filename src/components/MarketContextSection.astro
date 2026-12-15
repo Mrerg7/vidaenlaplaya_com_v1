@@ -1,76 +1,88 @@
 ---
-const stats = [
-  { value: '636M+', label: 'Total Spanish speakers worldwide' },
-  { value: '$100B+', label: 'Global beach tourism market annually' },
-  { value: '21', label: 'Spanish-speaking countries worldwide' },
+const pillars = [
+  {
+    label: 'Bilingual Clarity',
+    detail: 'Reads naturally across Spanish-speaking regions and stays effortless to pronounce for English audiences.',
+  },
+  {
+    label: 'Coastal Identity',
+    detail: 'Anchors a brand around beach culture, warmth, leisure, and shoreline living from the first impression.',
+  },
+  {
+    label: 'Direct .com Anchor',
+    detail: 'Clean, hyphen-free dot-com domain suited for web, editorial publishing, hospitality, and product packaging.',
+  },
 ];
 
-const comparables = [
-  { name: 'VacationRentals.com', price: '$35,000,000', year: '2007', note: 'Acquired by HomeAway' },
-  { name: 'Voice.com', price: '$30,000,000', year: '2019', note: 'Announced in SEC filing' },
-  { name: 'Hotels.com', price: '$11,000,000', year: '2001', note: 'Travel category-defining .com' },
-  { name: 'Vacation.Rentals', price: '$500,300', year: '2018', note: 'Record new-TLD sale' },
+const architecture = [
+  {
+    name: 'Wordmark & Emblem',
+    tag: 'Visual Identity',
+    note: 'Pairs naturally with sunlit bronze, turquoise, and linen palettes across digital and print touchpoints.',
+  },
+  {
+    name: 'Editorial Masthead',
+    tag: 'Publishing',
+    note: 'Organizes destination guides, coastal interviews, photography essays, and bilingual newsletters under one roof.',
+  },
+  {
+    name: 'Hospitality Umbrella',
+    tag: 'Stays & Retreats',
+    note: 'Provides a single memorable home for coastal stays, seasonal retreats, or regional travel itineraries.',
+  },
+  {
+    name: 'Consumer Label',
+    tag: 'Lifestyle Goods',
+    note: 'Translates smoothly to resortwear, surf accessories, home textiles, and coastal fragrance lines.',
+  },
 ];
 ---
 
-<section id="value" class="py-20 sm:py-24 px-4 sm:px-6 bg-ocean-50/60 dark:bg-abyss-900 scroll-mt-24">
+<section id="positioning" class="py-16 sm:py-22 px-4 sm:px-6 bg-ocean-50/60 dark:bg-abyss-900 scroll-mt-24">
   <div class="max-w-5xl mx-auto">
-    <div class="accent-line mb-8 reveal"></div>
-    <h2 class="section-title text-center mb-6 reveal">Market Context Supporting Premium Valuation</h2>
-    <p class="text-center text-ocean-600 dark:text-ocean-300 max-w-2xl mx-auto mb-14 reveal">
-      Where language, lifestyle, and luxury meet &mdash; the exact intersection this domain owns.
+    <div class="accent-line mb-7 reveal"></div>
+    <h2 class="section-title text-center mb-5 reveal">Bilingual &amp; Coastal Positioning</h2>
+    <p class="text-center text-ocean-600 dark:text-ocean-300 max-w-2xl mx-auto mb-12 reveal">
+      Where everyday Spanish expression meets coastal hospitality, travel storytelling, and lifestyle design.
     </p>
 
-    <div class="space-y-7 max-w-3xl mx-auto text-lg text-ocean-700 dark:text-ocean-200 leading-relaxed">
+    <div class="space-y-6 max-w-3xl mx-auto text-lg text-ocean-700 dark:text-ocean-200 leading-relaxed">
       <p class="reveal">
-        The global beach tourism market is valued in the hundreds of billions annually and continues to grow steadily,
-        driven by demand for experiential and coastal escapes. Broader coastal and maritime tourism represents an even
-        larger economic force.
+        Coastal travel, shoreline architecture, and beach lifestyle brands span geographies and languages. A name rooted
+        in a genuine phrase gives a project warmth and immediacy without requiring heavy explanation.
       </p>
       <p class="reveal">
-        Spanish-speaking markets span Latin America, Spain, and a large, high-purchasing-power Hispanic population in the
-        United States. Combined with universal aspirational appeal, VidaEnLaPlaya.com sits at the intersection of language,
-        lifestyle, and luxury.
-      </p>
-      <p class="reveal">
-        Premium .com domains that are short, memorable, emotionally positive, and category-relevant routinely achieve
-        mid-to-high five-figure (and often six-figure) valuations when they align with serious brand-building or
-        investment strategies. This domain checks every box for a high-acquisition-price asset.
+        Because <em>vida en la playa</em> is familiar across Latin America, Spain, and bilingual communities in North
+        America, <strong class="text-ocean-900 dark:text-white font-semibold">vidaenlaplaya.com</strong> can serve either
+        a Spanish-first audience or a dual-language coastal publication and brand.
       </p>
     </div>
 
-    <!-- Stats row -->
-    <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 sm:gap-6 mt-14">
-      {stats.map((s, i) => (
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 sm:gap-6 mt-12">
+      {pillars.map((p) => (
         <div class="glass rounded-2xl p-7 text-center reveal">
-          <div class="text-4xl font-serif font-bold text-ocean-700 dark:text-ocean-300 mb-2">{s.value}</div>
-          <p class="text-ocean-600 dark:text-ocean-300 text-sm">{s.label}</p>
+          <div class="font-serif text-xl font-bold text-ocean-800 dark:text-ocean-200 mb-2">{p.label}</div>
+          <p class="text-ocean-600 dark:text-ocean-300 text-sm leading-relaxed">{p.detail}</p>
         </div>
       ))}
     </div>
 
-    <!-- Comparable public sales (social proof) -->
-    <div class="mt-16">
+    <div class="mt-14">
       <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ocean-900 dark:text-white text-center mb-3 reveal">
-        Public Comparable Domain Sales
+        Illustrative Brand Architecture
       </h3>
       <p class="text-center text-sm text-ocean-600 dark:text-ocean-300 max-w-2xl mx-auto mb-8 reveal">
-        Category-defining descriptive names have historically transacted at serious prices. Most premium sales, however,
-        happen privately &mdash; the records below are the publicly announced exceptions.
+        Examples of how an independent buyer might structure content, products, or hospitality concepts around the domain.
       </p>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-        {comparables.map((c, i) => (
-          <div class="glass rounded-2xl p-5 text-center reveal">
-            <div class="font-semibold text-ocean-900 dark:text-white break-all">{c.name}</div>
-            <div class="font-serif text-2xl font-bold text-sand-600 dark:text-sand-400 mt-1">{c.price}</div>
-            <div class="text-xs text-ocean-600 dark:text-ocean-300 mt-1">{c.year} &middot; {c.note}</div>
+        {architecture.map((item) => (
+          <div class="glass rounded-2xl p-5 text-left reveal">
+            <span class="text-[11px] font-bold uppercase tracking-[1.4px] text-sand-700 dark:text-sand-400">{item.tag}</span>
+            <div class="font-serif text-lg font-semibold text-ocean-900 dark:text-white mt-1.5">{item.name}</div>
+            <p class="text-xs text-ocean-600 dark:text-ocean-300 mt-2 leading-relaxed">{item.note}</p>
           </div>
         ))}
       </div>
-      <p class="text-xs text-ocean-600 dark:text-ocean-300 text-center mt-5">
-        Sources: company announcements, SEC filings, and domain-industry press. Shown for context only &mdash; not a
-        guarantee of future value.
-      </p>
     </div>
   </div>
 </section>

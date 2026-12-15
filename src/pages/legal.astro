@@ -1,0 +1,74 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../consts';
+import {
+  breadcrumbNode,
+  graph,
+  productNode,
+  webPageNode,
+  websiteNode,
+} from '../lib/schema';
+
+const title = `Legal Notice — ${SITE.domain} (Domain for Sale)`;
+const description = `Legal notice and domain-only sale terms for ${SITE.domain}. Illustrative concept preview; not an operating business. ${SITE.askingLine}.`;
+
+const jsonLd = graph([
+  websiteNode(),
+  productNode(),
+  webPageNode({ path: '/legal/', title, description }),
+  breadcrumbNode([
+    { name: 'Home', path: '/' },
+    { name: 'Legal', path: '/legal/' },
+  ]),
+]);
+---
+
+<BaseLayout title={title} description={description} canonicalPath="/legal/" jsonLd={jsonLd}>
+  <section class="py-14 sm:py-20 px-4 sm:px-6 ocean-gradient">
+    <div class="max-w-3xl mx-auto">
+      <nav aria-label="Breadcrumb" class="text-sm text-ocean-600 dark:text-ocean-300 mb-8">
+        <ol class="flex flex-wrap items-center gap-2">
+          <li><a href="/" class="hover:text-ocean-900 dark:hover:text-white py-2 inline-block">{SITE.domain}</a></li>
+          <li aria-hidden="true">/</li>
+          <li class="text-ocean-900 dark:text-white">Legal</li>
+        </ol>
+      </nav>
+
+      <span class="pill">DISCLOSURE</span>
+      <h1 class="section-title mt-4 mb-10">
+        Legal notice &amp; domain-only terms
+      </h1>
+
+      <div class="space-y-6">
+        <section class="glass rounded-2xl p-6 sm:p-8">
+          <h2 class="font-serif text-xl font-bold text-ocean-900 dark:text-white mb-3">Illustrative concept preview</h2>
+          <p class="text-ocean-700 dark:text-ocean-300 leading-relaxed">{SITE.legalNotice}</p>
+        </section>
+
+        <section class="glass rounded-2xl p-6 sm:p-8">
+          <h2 class="font-serif text-xl font-bold text-ocean-900 dark:text-white mb-3">Scope of sale &amp; escrow</h2>
+          <p class="text-ocean-700 dark:text-ocean-300 leading-relaxed">
+            Any acquisition of {SITE.domain} is strictly a domain-only sale covering the domain name registration and DNS control. No operating business, real estate brokerage, property listing, hospitality operation, travel service, social handle, or trademark warranty is included. {SITE.askingLine}. Completed agreements close through an escrow provider chosen by buyer and seller.
+          </p>
+        </section>
+
+        <section class="glass rounded-2xl p-6 sm:p-8">
+          <h2 class="font-serif text-xl font-bold text-ocean-900 dark:text-white mb-3">No advice, endorsements, or securities offering</h2>
+          <p class="text-ocean-700 dark:text-ocean-300 leading-relaxed">
+            Nothing published on {SITE.domain} constitutes legal, financial, tax, or real estate advice, nor an offer of securities. This preview is unaffiliated with any municipality, tourism board, resort operator, property developer, or third party. Prospective buyers are responsible for their own independent due diligence and trademark review prior to closing.
+          </p>
+        </section>
+
+        <section class="glass rounded-2xl p-6 sm:p-8">
+          <h2 class="font-serif text-xl font-bold text-ocean-900 dark:text-white mb-3">Privacy &amp; direct contact</h2>
+          <p class="text-ocean-700 dark:text-ocean-300 leading-relaxed">
+            This static website contains no web forms, no user accounts, and no browser storage or tracking cookies. Inquiries regarding {SITE.domain} are accepted solely by email at
+            <a href={SITE.mailto} class="font-semibold text-ocean-800 dark:text-ocean-200 underline underline-offset-4">
+              {SITE.email}
+            </a>.
+          </p>
+        </section>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

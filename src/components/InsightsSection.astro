@@ -2,56 +2,57 @@
 const posts = [
   {
     href: '/insights/how-premium-domains-are-valued/',
-    title: 'How Premium Domain Names Are Valued',
+    title: 'What Makes a Coastal .com Domain Memorable',
     excerpt:
-      'Length, extension, keyword demand, brandability, and comparable sales — the factors that move a .com from four figures into six.',
-    tag: 'Valuation',
+      'Extension clarity, natural phrasing, bilingual pronunciation, and brand fit — practical criteria for evaluating a coastal domain.',
+    tag: 'Naming',
   },
   {
     href: '/insights/coastal-lifestyle-domains/',
-    title: 'Why Coastal &amp; Lifestyle Domains Command a Premium',
+    title: 'Why Descriptive Coastal Domains Travel Across Markets',
     excerpt:
-      'Beach, travel, and wellness brands compete for the same few memorable names. Here is why descriptive coastal .coms stay scarce.',
-    tag: 'Market Trends',
+      'Hospitality, travel media, and lifestyle labels rely on plain, evocative names that audiences remember on first hearing.',
+    tag: 'Brand Strategy',
   },
   {
     href: '/insights/how-to-buy-a-domain-with-escrow/',
-    title: 'How to Buy a Domain Name Securely with Escrow',
+    title: 'How a Domain-Only Escrow Transfer Works',
     excerpt:
-      'A step-by-step walkthrough of a safe domain purchase: offer, agreement, escrow funding, auth-code transfer, and handover.',
-    tag: 'Buyer Guide',
+      'A practical walkthrough of closing a domain transfer: written terms, mutual escrow selection, authorization code, and DNS handover.',
+    tag: 'Transfer Guide',
   },
 ];
 ---
 
-<section id="insights" class="py-20 sm:py-24 px-4 sm:px-6 scroll-mt-24">
+<section id="insights" class="py-16 sm:py-22 px-4 sm:px-6 scroll-mt-24">
   <div class="max-w-5xl mx-auto">
-    <div class="accent-line mb-8 reveal"></div>
-    <h2 class="section-title text-center mb-6 reveal">Insights for Serious Buyers</h2>
-    <p class="text-lg text-ocean-600 dark:text-ocean-300 text-center max-w-2xl mx-auto mb-12 reveal">
-      Short, practical guides on domain valuation, coastal brand strategy, and secure acquisition.
+    <div class="accent-line mb-7 reveal"></div>
+    <h2 class="section-title text-center mb-5 reveal">Editorial Notes &amp; Guides</h2>
+    <p class="text-lg text-ocean-600 dark:text-ocean-300 text-center max-w-2xl mx-auto mb-10 reveal">
+      Concise primers on bilingual coastal naming, brand clarity, and domain-only transfer mechanics.
     </p>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-      {posts.map((p, i) => (
+      {posts.map((p) => (
         <a
           href={p.href}
-          data-track={`insight-${i + 1}`}
           class="glass rounded-2xl p-6 flex flex-col transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-ocean-900/10 reveal dark:hover:shadow-black/40"
         >
           <span class="pill self-start mb-4">{p.tag}</span>
-          <h3 class="font-serif text-lg font-semibold text-ocean-900 dark:text-white mb-2" set:html={p.title} />
-          <p class="text-sm text-ocean-700 dark:text-ocean-300 leading-relaxed flex-1" set:html={p.excerpt} />
+          <h3 class="font-serif text-lg font-semibold text-ocean-900 dark:text-white mb-2">{p.title}</h3>
+          <p class="text-sm text-ocean-700 dark:text-ocean-300 leading-relaxed flex-1">{p.excerpt}</p>
           <span class="mt-4 text-sm font-semibold text-ocean-700 dark:text-ocean-200 inline-flex items-center gap-1">
-            Read the guide
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+            Read note
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
           </span>
         </a>
       ))}
     </div>
 
     <p class="text-center mt-8">
-      <a href="/insights/" data-track="insights-all" class="cta-secondary px-6 py-3 text-sm">
+      <a href="/insights/" class="cta-secondary px-6 py-3 text-sm">
         View all insights
       </a>
     </p>

@@ -1,25 +1,27 @@
-<footer class="bg-ocean-950 dark:bg-abyss-950 text-ocean-300 pt-16 pb-10 px-4 sm:px-6 border-t border-ocean-900">
+---
+import { NAV_LINKS, SITE } from '../consts';
+---
+
+<footer class="bg-ocean-950 dark:bg-abyss-950 text-ocean-300 pt-14 pb-10 px-4 sm:px-6 border-t border-ocean-900">
   <div class="max-w-5xl mx-auto text-center">
-    <!-- Domain acquisition CTA -->
     <div class="mb-10">
-      <span class="pill bg-ocean-900 text-ocean-300">PREMIUM DOMAIN AVAILABLE</span>
+      <span class="pill bg-ocean-900 text-ocean-200">DOMAIN FOR SALE &middot; {SITE.askingLine.toUpperCase()}</span>
       <a
         href="/"
-        class="block font-serif text-2xl sm:text-3xl text-white font-semibold tracking-tight hover:text-ocean-300 transition-colors mt-5 mb-3"
+        class="block font-serif text-2xl sm:text-3xl text-white font-semibold tracking-tight hover:text-ocean-300 transition-colors mt-4 mb-3"
       >
-        VidaEnLaPlaya<span class="text-sand-500">.com</span>
+        VidaEnLaPlaya<span class="text-sand-400">.com</span>
       </a>
-      <p class="text-ocean-400/90 max-w-xl mx-auto mb-6 text-base">
-        The one-of-one .com that owns &ldquo;Beach Life&rdquo;. Asking $75,000 USD &mdash; serious offers considered.
+      <p class="text-ocean-300/90 max-w-xl mx-auto mb-6 text-base">
+        {SITE.askingLine}. Domain-only sale closing through an escrow provider chosen by buyer and seller. Direct inquiries via email only.
       </p>
 
       <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 max-w-2xl mx-auto">
         <a
-          href="mailto:sales@desertrich.com?subject=Acquisition%20Inquiry%20-%20VidaEnLaPlaya.com&body=Hi%2C%0A%0AI%27m%20interested%20in%20VidaEnLaPlaya.com.%0A%0AName%3A%0ACompany%3A%0A"
-          data-track="footer-inquire"
+          href={SITE.mailto}
           class="cta-accent px-6 py-3 text-base break-all sm:break-normal"
         >
-          Inquire: sales@desertrich.com
+          Email: {SITE.email}
         </a>
         <button
           id="copyEmailBtn"
@@ -32,45 +34,28 @@
           <span>Copy Email</span>
         </button>
       </div>
-
-      <div class="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs text-ocean-400">
-        <span>Escrow.com protected</span>
-        <span aria-hidden="true">&bull;</span>
-        <span>SSL secured</span>
-        <span aria-hidden="true">&bull;</span>
-        <span>Response within 24 hours</span>
-      </div>
     </div>
 
-    <!-- Internal linking (SEO) -->
-    <nav aria-label="Footer" class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm font-medium text-ocean-400 mb-8">
-      <a href="/#meaning" class="hover:text-white py-2">The Meaning</a>
-      <a href="/#why" class="hover:text-white py-2">Why Premium</a>
-      <a href="/#opportunity" class="hover:text-white py-2">Opportunities</a>
-      <a href="/#value" class="hover:text-white py-2">Market Value</a>
-      <a href="/#acquire" class="hover:text-white py-2">How to Acquire</a>
-      <a href="/#faq" class="hover:text-white py-2">FAQ</a>
-      <a href="/#offer" class="hover:text-white py-2">Make an Offer</a>
-      <a href="/insights/" class="hover:text-white py-2">Insights</a>
-      <a href="/sitemap-index.xml" class="hover:text-white py-2">Sitemap</a>
+    <nav aria-label="Footer" class="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-medium text-ocean-300 mb-8">
+      {NAV_LINKS.map((link) => (
+        <a href={link.href} class="hover:text-white py-2 transition-colors">
+          {link.label}
+        </a>
+      ))}
+      <a href="/robots.txt" class="hover:text-white py-2 transition-colors">robots.txt</a>
+      <a href="/sitemap-index.xml" class="hover:text-white py-2 transition-colors">Sitemap</a>
     </nav>
 
-    <!-- Disclaimer + bottom -->
-    <div class="border-t border-ocean-900 pt-8">
-      <p class="text-xs text-ocean-400/90 leading-relaxed max-w-2xl mx-auto mb-6">
-        <strong class="text-ocean-300">Disclaimer:</strong> This website is for demonstration and informational purposes only.
-        It does not constitute an offer of services, a commitment to deploy, or a guarantee of outcomes. All statistics,
-        projections, and references to specific technologies are based on publicly available information as of June 2026
-        and are subject to change. Comparable sales shown are publicly announced transactions.
+    <div class="border-t border-ocean-900 pt-7">
+      <p class="text-xs text-ocean-300/85 leading-relaxed max-w-3xl mx-auto mb-6">
+        {SITE.legalNotice}
       </p>
-      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 text-xs text-ocean-400/90">
-        <p>&copy; {new Date().getFullYear()} VidaEnLaPlaya.com &mdash; A premium domain available for acquisition.</p>
-        <div class="flex items-center justify-center gap-4">
-          <span>Premium .com</span>
-          <span class="hidden md:inline" aria-hidden="true">&bull;</span>
-          <span>Bilingual reach</span>
-          <span class="hidden md:inline" aria-hidden="true">&bull;</span>
-          <span>One of one</span>
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 text-xs text-ocean-400">
+        <p>{SITE.copyright}</p>
+        <div class="flex items-center justify-center gap-3 uppercase tracking-wider text-[11px]">
+          <span>Illustrative concept preview</span>
+          <span aria-hidden="true">&middot;</span>
+          <span>Domain-only sale</span>
         </div>
       </div>
     </div>

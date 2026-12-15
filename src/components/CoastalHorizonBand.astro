@@ -1,0 +1,62 @@
+<section aria-label="Coastal horizon visual band" class="coastal-band relative overflow-hidden border-y border-ocean-900/40">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-8 pb-4 relative z-10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs tracking-[1.8px] uppercase text-ocean-200/85">
+    <span>Vida &middot; Playa &middot; Para&iacute;so</span>
+    <span class="text-sand-300/90">Bilingual coastal identity &middot; Illustrative concept preview</span>
+  </div>
+
+  <div class="relative h-28 sm:h-36 w-full overflow-hidden" aria-hidden="true">
+    <svg
+      viewBox="0 0 1440 160"
+      preserveAspectRatio="none"
+      class="w-full h-full block"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <defs>
+        <radialGradient id="coastalSun" cx="50%" cy="62%" r="45%">
+          <stop offset="0%" stop-color="#f3eee4" stop-opacity="0.92" />
+          <stop offset="35%" stop-color="#d4a853" stop-opacity="0.55" />
+          <stop offset="100%" stop-color="#163644" stop-opacity="0" />
+        </radialGradient>
+        <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#3c91a8" stop-opacity="0.45" />
+          <stop offset="50%" stop-color="#58acc2" stop-opacity="0.65" />
+          <stop offset="100%" stop-color="#2f6274" stop-opacity="0.45" />
+        </linearGradient>
+        <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#58acc2" stop-opacity="0.6" />
+          <stop offset="50%" stop-color="#8ecad9" stop-opacity="0.72" />
+          <stop offset="100%" stop-color="#3c91a8" stop-opacity="0.55" />
+        </linearGradient>
+        <linearGradient id="sandShore" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#c2a57a" stop-opacity="0.88" />
+          <stop offset="50%" stop-color="#d4c19f" stop-opacity="0.95" />
+          <stop offset="100%" stop-color="#b59060" stop-opacity="0.88" />
+        </linearGradient>
+      </defs>
+
+      <!-- Warm horizon glow -->
+      <ellipse cx="720" cy="86" rx="280" ry="74" fill="url(#coastalSun)" class="coastal-sun-glow" />
+      <circle cx="720" cy="88" r="32" fill="#f3eee4" fill-opacity="0.82" />
+
+      <!-- Horizon line -->
+      <line x1="0" y1="88" x2="1440" y2="88" stroke="#8ecad9" stroke-opacity="0.22" stroke-width="1" />
+
+      <!-- Layered tide curves -->
+      <path
+        class="coastal-wave-back"
+        d="M-60,96 C180,76 380,116 660,94 C940,72 1180,114 1500,90 L1500,160 L-60,160 Z"
+        fill="url(#waveGrad1)"
+      />
+      <path
+        class="coastal-wave-mid"
+        d="M-60,114 C220,94 460,132 760,110 C1060,88 1260,128 1500,108 L1500,160 L-60,160 Z"
+        fill="url(#waveGrad2)"
+      />
+      <path
+        class="coastal-wave-front"
+        d="M-60,134 C260,120 540,146 840,132 C1120,120 1320,142 1500,130 L1500,160 L-60,160 Z"
+        fill="url(#sandShore)"
+      />
+    </svg>
+  </div>
+</section>

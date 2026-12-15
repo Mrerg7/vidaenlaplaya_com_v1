@@ -1,25 +1,31 @@
+---
+import { NAV_LINKS, SITE } from '../consts';
+---
+
 <header id="site-nav" class="sticky top-0 z-50 glass transition-shadow">
-  <nav aria-label="Primary" class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
-    <a href="/" class="flex items-center min-w-0 rounded-lg text-ocean-800 dark:text-ocean-100 font-serif text-lg sm:text-xl font-semibold tracking-tight hover:text-ocean-600 dark:hover:text-ocean-300 transition-colors">
+  <nav aria-label="Primary" class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+    <a href="/" class="flex items-center gap-2.5 min-w-0 rounded-lg text-ocean-900 dark:text-ocean-100 font-serif text-lg sm:text-xl font-semibold tracking-tight hover:text-ocean-600 dark:hover:text-ocean-300 transition-colors">
+      <img src="/favicon.svg" alt="" width="28" height="28" class="w-7 h-7 shrink-0" aria-hidden="true" />
       <span class="truncate">VidaEnLaPlaya<span class="text-sand-700 dark:text-sand-400">.com</span></span>
     </a>
 
-    <!-- Desktop nav (internal linking) -->
-    <div class="hidden lg:flex items-center gap-6 text-sm font-medium">
-      <a href="/#meaning" class="text-ocean-700 hover:text-ocean-900 dark:text-ocean-300 dark:hover:text-white transition-colors py-3">The Meaning</a>
-      <a href="/#why" class="text-ocean-700 hover:text-ocean-900 dark:text-ocean-300 dark:hover:text-white transition-colors py-3">Why Premium</a>
-      <a href="/#opportunity" class="text-ocean-700 hover:text-ocean-900 dark:text-ocean-300 dark:hover:text-white transition-colors py-3">Opportunities</a>
-      <a href="/#value" class="text-ocean-700 hover:text-ocean-900 dark:text-ocean-300 dark:hover:text-white transition-colors py-3">Market Value</a>
-      <a href="/#faq" class="text-ocean-700 hover:text-ocean-900 dark:text-ocean-300 dark:hover:text-white transition-colors py-3">FAQ</a>
-      <a href="/insights/" class="text-ocean-700 hover:text-ocean-900 dark:text-ocean-300 dark:hover:text-white transition-colors py-3">Insights</a>
+    <div class="hidden xl:flex items-center gap-5 text-sm font-medium">
+      {NAV_LINKS.map((link) => (
+        <a
+          href={link.href}
+          class="text-ocean-700 hover:text-ocean-950 dark:text-ocean-200 dark:hover:text-white transition-colors py-2"
+        >
+          {link.label}
+        </a>
+      ))}
     </div>
 
     <div class="flex items-center gap-2 shrink-0">
       <button
         id="theme-toggle"
         type="button"
-        aria-label="Toggle dark mode"
-        class="w-12 h-12 inline-flex items-center justify-center rounded-xl border border-ocean-200 text-ocean-700 hover:bg-ocean-50 transition-all dark:border-ocean-800 dark:text-ocean-300 dark:hover:bg-abyss-900"
+        aria-label="Toggle color theme"
+        class="w-11 h-11 inline-flex items-center justify-center rounded-xl border border-ocean-200 text-ocean-700 hover:bg-ocean-50 transition-all dark:border-ocean-800 dark:text-ocean-300 dark:hover:bg-abyss-900"
       >
         <svg class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
@@ -30,19 +36,10 @@
       </button>
 
       <a
-        href="/#offer"
-        data-track="nav-make-offer"
-        class="hidden sm:inline-flex items-center px-4 lg:px-5 py-2.5 min-h-[48px] text-sm font-semibold rounded-xl border border-ocean-300 text-ocean-700 hover:bg-ocean-50 transition-all dark:border-ocean-700 dark:text-ocean-200 dark:hover:bg-abyss-900"
+        href={SITE.mailto}
+        class="hidden sm:inline-flex cta-primary px-4 lg:px-5 py-2 text-sm"
       >
-        Make an Offer
-      </a>
-
-      <a
-        href="mailto:sales@desertrich.com?subject=Acquisition%20Inquiry%20-%20VidaEnLaPlaya.com"
-        data-track="nav-inquire"
-        class="cta-primary px-4 lg:px-6 py-2.5 text-sm"
-      >
-        Inquire
+        Email an offer
       </a>
 
       <button
@@ -51,7 +48,7 @@
         aria-label="Open menu"
         aria-expanded="false"
         aria-controls="mobile-menu"
-        class="lg:hidden w-12 h-12 inline-flex items-center justify-center rounded-xl text-ocean-700 hover:bg-ocean-50 transition-all dark:text-ocean-300 dark:hover:bg-abyss-900"
+        class="xl:hidden w-11 h-11 inline-flex items-center justify-center rounded-xl border border-ocean-200 text-ocean-700 hover:bg-ocean-50 transition-all dark:border-ocean-800 dark:text-ocean-300 dark:hover:bg-abyss-900"
       >
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
@@ -59,4 +56,20 @@
       </button>
     </div>
   </nav>
+
+  <div id="mobile-menu" class="xl:hidden hidden border-t border-ocean-100 dark:border-ocean-900 bg-white dark:bg-abyss-950">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col gap-1">
+      {NAV_LINKS.map((link) => (
+        <a
+          href={link.href}
+          class="min-h-[44px] flex items-center px-3 rounded-xl text-base font-medium text-ocean-800 dark:text-ocean-100 hover:bg-ocean-50 dark:hover:bg-abyss-900 transition-colors"
+        >
+          {link.label}
+        </a>
+      ))}
+      <a href={SITE.mailto} class="cta-accent mt-2 w-full px-5 py-3 text-sm">
+        Email an offer
+      </a>
+    </div>
+  </div>
 </header>

@@ -1,48 +1,48 @@
 ---
-const drivers = [
+const strengths = [
   {
-    title: 'Exact-Match Linguistic Power',
-    body: 'The clean, hyphen-free phrase that Spanish speakers instantly recognize and emotionally connect with.',
+    title: 'Exact-Match Everyday Phrase',
+    body: 'A clean, hyphen-free .com built around the everyday Spanish expression for beach life, easy to say aloud and simple to remember.',
   },
   {
-    title: 'Global + Bilingual Reach',
-    body: 'Spanish is spoken by approximately 519 million native speakers and over 636 million total speakers worldwide. The domain also resonates with English-speaking audiences who associate Spanish with luxury, romance, and escape.',
+    title: 'Natural Bilingual Resonance',
+    body: 'Immediately legible to Spanish-speaking audiences across Latin America, Spain, and the Americas, while remaining intuitive to English-speaking travelers and readers.',
   },
   {
-    title: 'Instant Emotional Branding',
-    body: 'No explanation required. It immediately evokes relaxation, coastal luxury, wellness, adventure, and success.',
+    title: 'Evocative Coastal Imagery',
+    body: 'The phrase communicates sun, ocean, leisure, and hospitality in four short words without needing extra tagline explanation.',
   },
   {
-    title: 'Scarcity &amp; Memorability',
-    body: 'Short, flowing, easy to pronounce and spell. Perfect for logos, apps, social handles (<code class="text-ocean-600 bg-ocean-50 px-1 rounded dark:text-ocean-300 dark:bg-abyss-800">@vidaenlaplaya</code>), email, and advertising.',
+    title: 'Clean .com Extension',
+    body: 'Unmistakable dot-com spelling suitable for a flagship website, editorial masthead, mobile app, and matching email addresses.',
   },
   {
-    title: 'Built-In Marketing Advantage',
-    body: 'Strong relevance for Spanish-language searches around beach travel, coastal real estate, lifestyle content, and experiential luxury. Excellent storytelling foundation for paid campaigns and organic growth.',
+    title: 'Cross-Category Flexibility',
+    body: 'Fits equally well as a coastal hospitality brand, a travel publication, a beachwear and home goods label, or a beachfront living portal.',
   },
   {
-    title: 'Appreciating Strategic Asset',
-    body: 'Clean, positive-connotation, category-defining .com domains with international appeal remain exceptionally rare and continue to demonstrate strong long-term value in private transactions and premium marketplaces.',
+    title: 'Direct Brand Recall',
+    body: 'Straightforward phonetics make the name practical for print, signage, word-of-mouth referrals, and bilingual digital campaigns.',
   },
 ];
 ---
 
-<section id="why" class="py-20 sm:py-24 px-4 sm:px-6 bg-ocean-50/60 dark:bg-abyss-900 scroll-mt-24">
+<section id="why" class="py-16 sm:py-22 px-4 sm:px-6 bg-ocean-50/60 dark:bg-abyss-900 scroll-mt-24">
   <div class="max-w-5xl mx-auto">
-    <div class="accent-line mb-8 reveal"></div>
-    <h2 class="section-title text-center mb-6 reveal">Why VidaEnLaPlaya.com Is a True Premium Asset</h2>
-    <p class="text-center text-ocean-600 dark:text-ocean-300 max-w-2xl mx-auto mb-14 reveal">
-      Six reasons this domain behaves like a strategic asset rather than a commodity listing.
+    <div class="accent-line mb-7 reveal"></div>
+    <h2 class="section-title text-center mb-5 reveal">Why VidaEnLaPlaya.com Stands Apart</h2>
+    <p class="text-center text-ocean-600 dark:text-ocean-300 max-w-2xl mx-auto mb-12 reveal">
+      Six naming qualities that give this coastal .com clarity across hospitality, travel, and lifestyle concepts.
     </p>
 
     <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
-      {drivers.map((d, i) => (
+      {strengths.map((item, i) => (
         <div class="glass rounded-2xl p-7 sm:p-8 reveal">
           <div class="w-10 h-10 rounded-full bg-ocean-100 dark:bg-ocean-900 flex items-center justify-center mb-4">
             <span class="text-ocean-700 dark:text-ocean-300 font-bold text-lg">{i + 1}</span>
           </div>
-          <h3 class="font-serif text-xl font-semibold text-ocean-900 dark:text-white mb-3" set:html={d.title} />
-          <p class="text-ocean-700 dark:text-ocean-300 leading-relaxed" set:html={d.body} />
+          <h3 class="font-serif text-xl font-semibold text-ocean-900 dark:text-white mb-3">{item.title}</h3>
+          <p class="text-ocean-700 dark:text-ocean-300 leading-relaxed">{item.body}</p>
         </div>
       ))}
     </div>

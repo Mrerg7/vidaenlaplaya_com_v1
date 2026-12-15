@@ -41,13 +41,15 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    overflow-x: hidden;
+    overflow-x: clip;
+    max-width: 100%;
     color-scheme: light dark;
   }
 
   body {
     @apply bg-white text-ocean-900 font-sans antialiased dark:bg-abyss-950 dark:text-ocean-100;
-    overflow-x: hidden;
+    overflow-x: clip;
+    max-width: 100%;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;

@@ -16,28 +16,20 @@ export function websiteNode() {
     alternateName: SITE.name,
     url: `${SITE.url}/`,
     description: SITE.description,
-    inLanguage: 'en-US',
+    inLanguage: 'en-US'
   };
 }
 
 export function productNode() {
   return {
-    '@type': 'Product',
+    "@type": "Thing",
     '@id': productId,
     name: SITE.domain,
     category: 'Domain Name',
-    brand: { '@type': 'Brand', name: SITE.name },
     description:
       'vidaenlaplaya.com is a domain name offered for acquisition as a domain-only sale. Serious offers considered. Illustrative concept preview; not an operating business.',
     url: `${SITE.url}/`,
-    image: SITE.ogImage,
-    offers: {
-      '@type': 'Offer',
-      url: `${SITE.url}/acquire/`,
-      availability: 'https://schema.org/InStock',
-      description:
-        'Serious offers considered. Domain-only sale closed through an escrow provider chosen by buyer and seller.',
-    },
+    image: SITE.ogImage
   };
 }
 
@@ -56,7 +48,7 @@ export function webPageNode(opts: {
     inLanguage: 'en-US',
     isPartOf: { '@id': siteId },
     about: { '@id': productId },
-    dateModified: SITE.updated,
+    dateModified: SITE.updated
   };
 }
 
@@ -67,8 +59,8 @@ export function breadcrumbNode(items: { name: string; path: string }[]) {
       '@type': 'ListItem',
       position: index + 1,
       name: item.name,
-      item: item.path === '/' ? `${SITE.url}/` : `${SITE.url}${item.path}`,
-    })),
+      item: item.path === '/' ? `${SITE.url}/` : `${SITE.url}${item.path}`
+    }))
   };
 }
 
@@ -80,9 +72,9 @@ export function faqNode(faqs: readonly FaqItem[]) {
       name: faq.question,
       acceptedAnswer: {
         '@type': 'Answer',
-        text: faq.answer,
-      },
-    })),
+        text: faq.answer
+      }
+    }))
   };
 }
 
@@ -103,13 +95,13 @@ export function articleNode(opts: {
     datePublished: opts.publishedTime,
     dateModified: opts.modifiedTime ?? opts.publishedTime,
     mainEntityOfPage: { '@id': `${fullUrl}#webpage` },
-    about: { '@id': productId },
+    about: { '@id': productId }
   };
 }
 
 export function graph(nodes: Record<string, unknown>[]) {
   return {
     '@context': 'https://schema.org',
-    '@graph': nodes,
+    '@graph': nodes
   };
 }
